@@ -1,7 +1,11 @@
 ---
 name: save-radar
-description: Turn your Instagram "Saved" posts into a living swipe file. Scrapes your private saved collections (only your logged-in browser can see them), logs every saved post into a CSV, breaks down each reel's hook / format / script / why-it-works, and renders a dark HTML swipe-file report. Supports a nightly 12 AM automation that captures new saves while you sleep. Trigger on /save-radar, "run save-radar", "log my saved posts", "analyze my saved reels".
+description: "Turn his Instagram Saved posts into a living swipe file: scrape private saved collections from his logged-in browser, log every post to a CSV, break down each reel's hook, format, script and why it works, render a dark HTML report; nightly 12 AM automation. Trigger on /save-radar, 'run save-radar', 'log my saved posts', 'analyze my saved reels'. Report-from-saves sibling: /viral-saved."
 ---
+
+## When to use (full trigger text, moved from frontmatter 2026-12-20)
+
+Turn your Instagram "Saved" posts into a living swipe file. Scrapes your private saved collections (only your logged-in browser can see them), logs every saved post into a CSV, breaks down each reel's hook / format / script / why-it-works, and renders a dark HTML swipe-file report. Supports a nightly 12 AM automation that captures new saves while you sleep. Trigger on /save-radar, "run save-radar", "log my saved posts", "analyze my saved reels".
 
 # save-radar — your Instagram saves → a CSV log + a swipe-file report
 
